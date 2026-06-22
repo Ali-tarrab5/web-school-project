@@ -1,0 +1,41 @@
+    body{
+      font-family: "Time New Roman"
+    }
+    
+footer a.nav-link {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #ccc !important
+}
+
+footer a.nav-link:hover {
+    background-color: transparent;
+    color: #f7a000 !important
+}
+
+footer .footer-logo {
+    width: 155px;
+    height: 155px
+}
+
+footer .footer-heading {
+    font-size: 23px;
+    font-weight: 700;
+    color: #f7a000
+}
+
+footer,
+footer .text-muted,
+footer .footer-description {
+    color: #ccc !important
+}
+
+footer a.text-muted:hover {
+    color: #f7a000 !important
+}
+
+footer .copyright p {
+    margin: 0;
+    font-size: 0.85em;
+    color: #888 !important
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Alumni - Cambridge Public High School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="bg-blue-800 text-white h-12 px-5 py-3 flex justify-between items-center">
+      <ul>
+        <a href="mailto:alitarrab010@gmail.com" class="hover:underline">alitarrab010@gmail.com</a>
+      </ul>
+      <ul class="text-lg space-x-4">
+        <a href="index.html" class="hover:text-yellow-400"><b>Home</b></a>
+        <a href="aboutus.html" class="hover:text-yellow-400"><b>About Us</b></a>
+        <a href="contact.html" class="hover:text-yellow-400"><b>Contact Us</b></a>
+        <a href="alumni.html" class="text-yellow-400"><b>Alumni</b></a>
+      </ul>
+    </nav>
+
+    <div class="bg-gray-100 flex flex-col items-center py-4">
+      <a href="index.html">
+        <img src="images/logo.png" alt="School Logo" class="h-20">
+      </a>
+      <h2 class="text-2xl font-bold mt-2">Cambridge Public High School</h2>
+    </div>
+  </header>
+
+  <section class="relative bg-cover bg-center h-[300px]" style="background-image: url('img/c3.jpg');">
+    <div class="absolute inset-0 bg-blue-900 bg-opacity-70 flex justify-center items-center text-white">
+      <h1 class="text-4xl md:text-5xl font-bold">Our Proud Alumni</h1>
+    </div>
+  </section>
+
+  <section class="py-12 px-6 md:px-16 text-center">
+    <h2 class="text-3xl font-bold text-blue-800">Connecting Generations of Excellence</h2>
+    <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+      The Cambridge Public High School alumni network celebrates the achievements of our graduates
+      who continue to make a difference in their communities and professions across the world.
+      Together, we uphold the values of excellence, integrity, and service that define our alma mater.
+    </p>
+  </section>
+
+  <section class="bg-gray-100 py-12 px-6 md:px-16">
+    <h2 class="text-3xl font-bold text-blue-800 text-center mb-8">Distinguished Alumni</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+ 
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-lg transition">
+        <img src="images/alumni1.jpg" alt="Alumni 1" class="w-32 h-34 rounded-full mx-auto mb-4 object-cover">
+        <h3 class="text-xl font-semibold text-blue-700">M.Ali Sadiq</h3>
+        <p class="text-gray-600">Pakistan Army Officer</p>
+        <p class="text-sm mt-3 text-gray-500">Batch of 2019</p>
+      </div>
+
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-lg transition">
+        <img src="images/alumni2.jpg" alt="Alumni 2" class="w-32 h-34 rounded-full mx-auto mb-4 object-cover">
+        <h3 class="text-xl font-semibold text-blue-700">M.Afnan Aslam</h3>
+        <p class="text-gray-600">Pharmasict</p>
+        <p class="text-sm mt-3 text-gray-500">Batch of 2017</p>
+      </div>
+
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-lg transition">
+        <img src="images/alumni3.jpg" alt="Alumni 3" class="w-32 h-34 rounded-full mx-auto mb-4 object-cover"> 
+        <h3 class="text-xl font-semibold text-blue-700">Umair Farooq</h3>
+        <p class="text-gray-600">Cricketer</p>
+        <p class="text-sm mt-3 text-gray-500">Batch of 2020</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-6 md:px-16 text-center">
+    <h2 class="text-3xl font-bold text-blue-800 mb-4">Join the Alumni Network</h2>
+    <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
+      Stay connected with your school family! Fill out the form below to join our alumni community and 
+      receive updates about reunions, events, and opportunities to give back.
+    </p>
+
+    <form action="save_alumni.php" method="POST" class="bg-gray-100 p-8 rounded-xl shadow-md max-w-lg mx-auto text-left space-y-4">
+      <div>
+        <label class="block text-gray-700 mb-1">Full Name</label>
+        <input type="text" name="name" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+      <div>
+        <label class="block text-gray-700 mb-1">Graduation Year</label>
+        <input type="number" name="year" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+      <div>
+        <label class="block text-gray-700 mb-1">Current Occupation</label>
+        <input type="text" name="occupation" class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+      <div>
+        <label class="block text-gray-700 mb-1">Email Address</label>
+        <input type="email" name="email" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+      <button type="submit" class="bg-blue-800 text-white px-6 py-2 rounded-lg hover:bg-blue-900 transition w-full">
+        Submit
+      </button>
+    </form>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-200 pt-12 pb-6 mt-12">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+
+      <div class="lg:col-span-2">
+        <img src="images/logo.png" alt="Law logo" class="w-24 h-24 mb-4 rounded-full object-cover">
+        <p class="text-sm leading-relaxed">
+          Empowering students for a brighter future, since 2000.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Navigation</h3>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+          <li><a href="alumni.html" class="hover:text-white">Alumni</a></li>
+          <li><a href="aboutus.html" class="hover:text-white">About</a></li>
+          <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Student Services</h3>
+        <ul class="space-y-1">
+          <li><a class="hover:text-white">Admissions</a></li>
+          <li><a class="hover:text-white">Counseling Office</a></li>
+          <li><a class="hover:text-white">Fee & Accounts</a></li>
+          <li><a class="hover:text-white">Library</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">jaranwala Office</h3>
+        <ul class="space-y-1 text-sm">
+          <li class="text-gray-400">
+            jhumra road<br>
+            Jaranwala, Punjab, Pakistan
+          </li>
+          <li class="pt-2">
+            <a href="mailto:alitarrab010@gmail.com" class="text-gray-400 hover:text-white">alitarrab010@gmail.com</a>
+          </li>
+          <li>
+            <a href="tel:+923151728457" class="text-gray-400 hover:text-white">+92 315 1728457</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center border-t border-gray-700 pt-4 mt-8">
+      <p class="text-sm">© since 2000 - Cambridge Public High School. All Rights Reserved</p>
+    </div>
+
+  </div>
+</footer>
+<button id="scrollTopBtn" 
+  class="hidden fixed bottom-5 right-5 bg-blue-800 text-white p-3 rounded-full shadow-lg hover:bg-blue-600">
+  ↑
+</button>
+  <script src="script.js"></script>
+</body>
+</html>

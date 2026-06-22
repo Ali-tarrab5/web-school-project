@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Contact Us - Cambridge School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body >
+
+  <header>
+    <nav class="bg-blue-800 text-white h-12 px-5 py-3 flex justify-between items-center">
+      <ul>
+        <a href="mailto:alitarrab010@gmail.com" class="hover:underline">alitarrab010@gmail.com</a>
+      </ul>
+      <ul class="text-lg space-x-4">
+        <a href="index.html" class="hover:text-yellow-400"><b>Home</b></a>
+        <a href="aboutus.html" class="hover:text-yellow-400"><b>About Us</b></a>
+        <a href="contact.html" class="text-yellow-400"><b>Contact Us</b></a>
+        <a href="alumni.html" class="hover:text-yellow-400"><b>Alumni</b></a>
+      </ul>
+    </nav>
+
+    <div class="bg-gray-100 flex flex-col items-center py-4">
+  <a href="index.html">
+    <img src="images/logo.png" alt="School Logo" class="h-20">
+  </a>
+  <h2 class="text-2xl font-bold mt-2">Cambridge Public High School</h2>
+</div>
+  </header>
+
+  <section class="relative bg-cover bg-center h-[400px]" style="background-image:url('images/c.jpg')">
+    <div class="absolute inset-0 bg-blue-900 bg-opacity-70 flex justify-center items-center text-white">
+      <h1 class="text-4xl md:text-5xl font-bold">Contact Us</h1>
+    </div>
+  </section>
+
+  <section class="py-12 px-6 md:px-16 grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-800 mb-4">Get in Touch</h2>
+      <p class="text-gray-600 mb-6">
+        Have any questions or need more information? We’d love to hear from you!  
+        Reach out to us through the form or use the contact details below.
+      </p>
+
+      <div class="space-y-4 text-gray-700">
+        <p><strong>📍 Address:</strong> Cambridge Public High School, jhumra road, Jaranwala, Pakistan</p>
+        <p><strong>📞 Phone:</strong> +92 315 1728457</p>
+        <p><strong>📧 Email:</strong> <a href="mailto:alitarrab010@gmail.com" class="text-blue-700 hover:underline">info@cambridge.edu.pk</a></p>
+        <p><strong>🕒 Timings:</strong> Mon – Sat: 8:00 AM – 2:00 PM</p>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-3xl font-bold text-blue-800 mb-4">Send a Message</h2>
+      <form action="save_contact.php" method="POST" class="space-y-4 bg-gray-100 p-6 rounded-xl shadow-md">
+        <div>
+          <label class="block text-left text-gray-700 mb-1">Full Name</label>
+          <input type="text" name="name" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+        </div>
+        <div>
+          <label class="block text-left text-gray-700 mb-1">Email Address</label>
+          <input type="email" name="email" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none">
+        </div>
+        <div>
+          <label class="block text-left text-gray-700 mb-1">Message</label>
+          <textarea name="message" rows="4" required class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+        </div>
+        <button type="submit" class="bg-blue-800 text-white px-6 py-2 rounded-lg hover:bg-blue-900 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section class="mt-8">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3408.25656933099!2d73.423447!3d31.3242867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39227f56f986cd0b%3A0x6058f2a361816866!2sCambridge%20International%20college!5e0!3m2!1sen!2s!4v1782105867286!5m2!1sen!2s"
+      width="100%" 
+      height="400" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-200 pt-12 pb-6 mt-12">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+
+      <div class="lg:col-span-2">
+        <img src="images/logo.png" alt="Law logo" class="w-24 h-24 mb-4 rounded-full object-cover">
+        <p class="text-sm leading-relaxed">
+          Empowering students for a brighter future, since 2000.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Navigation</h3>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+          <li><a href="alumni.html" class="hover:text-white">Alumni</a></li>
+          <li><a href="aboutus.html" class="hover:text-white">About</a></li>
+          <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">Student Services</h3>
+        <ul class="space-y-1">
+          <li><a class="hover:text-white">Admissions</a></li>
+          <li><a class="hover:text-white">Counseling Office</a></li>
+          <li><a class="hover:text-white">Fee & Accounts</a></li>
+          <li><a class="hover:text-white">Library</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-3">jaranwala Office</h3>
+        <ul class="space-y-1 text-sm">
+          <li class="text-gray-400">
+            jhumra road<br>
+            Jaranwala, Punjab, Pakistan
+          </li>
+          <li class="pt-2">
+            <a href="mailto:alitarrab010@gmail.com" class="text-gray-400 hover:text-white">alitarrab010@gmail.com</a>
+          </li>
+          <li>
+            <a href="tel:+923151728457" class="text-gray-400 hover:text-white">+92 315 1728457</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center border-t border-gray-700 pt-4 mt-8">
+      <p class="text-sm">© since 2000 - Cambridge Public High School. All Rights Reserved</p>
+    </div>
+
+  </div>
+</footer>
+<button id="scrollTopBtn" 
+  class="hidden fixed bottom-5 right-5 bg-blue-800 text-white p-3 rounded-full shadow-lg hover:bg-blue-600">
+  ↑
+</button>
+<script src="script.js"></script>
+</body>
+</html>
